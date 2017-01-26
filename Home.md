@@ -6,6 +6,13 @@
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%201/Documentation/Chat%20Application.png]]
 
 
+### ISSUES
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%201/Documentation/Issues.PNG]]
+
+### MILESTONES
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%201/Documentation/milestone.PNG]]
+
+### BURNDOWN GRAPHS
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%201/Documentation/iteration1.PNG]]
 
 
