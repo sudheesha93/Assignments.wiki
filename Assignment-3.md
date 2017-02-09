@@ -2,12 +2,12 @@
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/LOGIN.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/fblogin.JPG]]
 
-https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/REG.JPG
+### REGISTRATION PAGE
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/REG.JPG]]
 
 ### MASHUP PAGE- TEXT TO SPEECH & SENTIMENT ANALYSIS
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/TS.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/TS1.JPG]]
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/mashup.JPG]]
 
 ###  WIREFRAMES
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%203/Documentation/SocialLogin_WireFrame1.JPG]]
