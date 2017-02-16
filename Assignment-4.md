@@ -1,23 +1,32 @@
 #  Simple Android Application with different activities
-### ANDROID PHONE
+# ANDROID PHONE
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/phone.jpg]]
-### LOGIN PAGE
+
+# LOGIN PAGE
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/login.png]]
-### LOGIN ERROR
+
+# LOGIN ERROR
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/loginerror.png]]
-### LOGIN SUCCESS
+
+# LOGIN SUCCESS
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/inter.png]]
-### REGISTRATION 
+
+# REGISTRATION 
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/reg.png]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/regdetails.png]]
-### REGISTRATION SUCCESS
+
+# REGISTRATION SUCCESS
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/regsucc.png]]
-### TEXT-TO-SPEECH
+
+# TEXT-TO-SPEECH
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/tts.png]]
-### DISPLAY MAP USING API
+
+# DISPLAY MAP USING API
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/Screenshot_20170215-215727.png]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/Screenshot_20170215-215739.png]][[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/Screenshot_20170215-215814.png]]
-### AVD
+
+# AVD
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/avdJPG.JPG]]
-### CONSOLE
+
+# CONSOLE
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/run.jpg]]
