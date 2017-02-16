@@ -1,4 +1,6 @@
 #  Simple Android Application with different activities
+### ANDROID PHONE
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/phone.jpg]]
 ### LOGIN PAGE
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%204/Documentation/login.png]]
 ### LOGIN ERROR
