@@ -13,6 +13,7 @@
 ### Open Camera and take an instant pic
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%205/Documentation/camera.png]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%205/Documentation/takenpic.png]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%205/Documentation/cam.png]]
 
 
 ### Present location by location manager by displaying selecting image on the map
