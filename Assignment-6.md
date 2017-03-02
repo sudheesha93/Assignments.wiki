@@ -1,13 +1,16 @@
 # 360 Degrees Video Viewer with Spatial Audio as an additional feature
+    ##Screenshots for Mega Coaster
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-235907.png]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-235914.png]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc1.png]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc2.png]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc3.png]]
+    ##Screenshots for moving truck
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-220725.png]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-220856.png]]
 [https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-220642.png[]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/Screenshot_20170301-213249.png]]
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc1.png]]
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc2.png]]
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/rc3.png]]
+
 
 # Developed a google card board application - Treasure Hunt
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%206/Documentation/cube3.png]]
