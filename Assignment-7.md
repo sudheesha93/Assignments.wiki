@@ -1,7 +1,7 @@
 ## ASE_LAB_ASSIGNMENT 7
 
 ## SUDHEESHA REDDY MUSKU
-## CLASS ID - 14 (16241536)
+## CLASS ID - 54 (16241536)
 
 ## Developed an application using ionic framework which has two simple buttons LOGIN & REGISTER
 
