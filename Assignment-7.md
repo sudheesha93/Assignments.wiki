@@ -28,16 +28,19 @@
 
 
 # Mobile Application Screenshots
-### Login Page
+## Login Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/loginp.JPG]]
+### User entering login credentials
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/lpdetails.JPG]]
 
-### Registration Page
+## Registration Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/registerp.JPG]]
+### New User entering the details for registration 
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/rpdetails.JPG]]
 
-### MashUp Page
+## MashUp Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/imgp1.JPG]]
+### Result obtained based on the search
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%207/Documentation/imgp2.JPG]]
 
 
