@@ -6,28 +6,29 @@
  ## Index Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web1.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web2.JPG]]
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web3.JPG]]
+
  ## Register Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/register.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/regdetails.JPG]]
 ## Home Page
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/SPLASH.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/home%201.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/home2.JPG]]
 
 ## Added Cordova Plugin to the existing ionic application
 
 ## -->Included Cordava Plugins
 ### Battery Status
+### InApp Browser
 ### ClipBoard
 ### SplashScreen
 
 ### Displaying the battery percentage on the android device
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/battery.png]]
 ### JavaScript Code for displaying battery status
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/BATTERYCODE.JPG]]
 
 ### Added ClipBoard Plugin in the index page which can be used to copy the text by long press
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/pp.JPG]]
 ### Code for ClipBoard Plugin
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/CLIPBOARD.JPG]]
  
@@ -37,24 +38,25 @@
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/SPLASH.JPG]]
 
 ###InApp Browser
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web3.JPG]]
 ### InApp Browser Code
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/INAPPBROWSER.JPG]]
 
 # YSLOW SCREENSHOTS FOR ALL THE HTML PAGES
  ## Index Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/login_yslow.JPG]]
-[[]]
 ## Register Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/reg_yslow.JPG]]
 ## Home Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/home_yslow.JPG]]
 
-DEPLOYMENT OF IONIC APPLICATION IN ANDROID DEVICE
+# DEPLOYMENT OF IONIC APPLICATION IN ANDROID DEVICE
+## Index
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p1.JPG]]
+## Register
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p2.JPG]]
-
+## Home
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p3.JPG]]
-[[]]
+
 
 
