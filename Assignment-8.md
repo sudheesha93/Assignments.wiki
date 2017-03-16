@@ -4,11 +4,12 @@
 
 ## Created three basic HTML Pages
  ## Index Page
-[[]]
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web1.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web2.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web3.JPG]]
  ## Register Page
-[[]]
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/register.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/regdetails.JPG]]
 ## Home Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/SPLASH.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/home2.JPG]]
@@ -31,7 +32,7 @@
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/CLIPBOARD.JPG]]
  
 ### SplashScreen Plugin
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/splash.png]]
 ### SplashScreen Code
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/SPLASH.JPG]]
 
@@ -42,14 +43,18 @@
 
 # YSLOW SCREENSHOTS FOR ALL THE HTML PAGES
  ## Index Page
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/login_yslow.JPG]]
 [[]]
 ## Register Page
-[[]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/reg_yslow.JPG]]
 ## Home Page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/home_yslow.JPG]]
 
 DEPLOYMENT OF IONIC APPLICATION IN ANDROID DEVICE
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p1.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p2.JPG]]
 
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p3.JPG]]
+[[]]
 
 
