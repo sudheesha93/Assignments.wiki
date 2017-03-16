@@ -17,10 +17,10 @@
 ## Added Cordova Plugin to the existing ionic application
 
 ## -->Included Cordava Plugins
-### Battery Status
-### InApp Browser
-### ClipBoard
-### SplashScreen
+### 1. Battery Status
+### 2. InApp Browser
+### 3. ClipBoard
+### 4. SplashScreen
 
 ### Displaying the battery percentage on the android device
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/battery.png]]
@@ -53,10 +53,12 @@
 # DEPLOYMENT OF IONIC APPLICATION IN ANDROID DEVICE
 ## Index
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p1.JPG]]
-## Register
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p2.JPG]]
-## Home
+## Register
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p3.JPG]]
+## Home
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p5.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/P6.JPG]]
 
 
 
