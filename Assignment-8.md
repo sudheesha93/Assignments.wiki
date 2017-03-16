@@ -22,22 +22,22 @@
 ### 3. ClipBoard
 ### 4. SplashScreen
 
-### Displaying the battery percentage on the android device
+### 1. Displaying the battery percentage on the android device
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/battery.png]]
 ### JavaScript Code for displaying battery status
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/BATTERYCODE.JPG]]
 
-### Added ClipBoard Plugin in the index page which can be used to copy the text by long press
+### 2. Added ClipBoard Plugin in the index page which can be used to copy the text by long press
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/pp.JPG]]
 ### Code for ClipBoard Plugin
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/CLIPBOARD.JPG]]
  
-### SplashScreen Plugin
+### 3. SplashScreen Plugin
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/splash.png]]
 ### SplashScreen Code
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/SPLASH.JPG]]
 
-###InApp Browser
+### 4. InApp Browser
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/web3.JPG]]
 ### InApp Browser Code
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/INAPPBROWSER.JPG]]
