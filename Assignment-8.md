@@ -57,7 +57,7 @@
 ## Register
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p3.JPG]]
 ## Home
-[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/p5.JPG]]
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/P5.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%208/Documentation/P6.JPG]]
 
 
