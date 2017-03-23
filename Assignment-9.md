@@ -28,3 +28,6 @@
 ### WireFrame for MashUp
 
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%209/Documentation/WF.png]]
+
+### Command Prompt - Running server.js
+[[https://github.com/sudheesha93/Assignments/blob/master/Assignment%209/Documentation/cmd.JPG]]
