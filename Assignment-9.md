@@ -7,7 +7,7 @@
 ### Index page
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%209/Documentation/1.JPG]]
 ### On giving the URL it displays the tags and the gender
-2 REST API's are used
+#### 2 REST API's are used
 ## Clarifai - provides tags related to the image 
 ## Uclassify - From the differents API's provided I have used GenderAnalyser which gives the gender percentage depending on the image url
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%209/Documentation/2.JPG]]
