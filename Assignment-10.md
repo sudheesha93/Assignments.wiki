@@ -48,4 +48,6 @@
 ## AWS - NODEJS PLATFORM
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%2010/Documentation/aws1.JPG]]
 [[https://github.com/sudheesha93/Assignments/blob/master/Assignment%2010/Documentation/aws2.JPG]]
+## Deployed the application on to Amazon instance and below is the URL
+ Sample-env-1.fmvmkawhnb.us-west-2.elasticbeanstalk.com 
 
